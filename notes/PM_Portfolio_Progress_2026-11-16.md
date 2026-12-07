@@ -84,3 +84,31 @@ Review the CareNest v1.1 branch and, after approval, merge/publish it and verify
 - **Gatherly and Rentwise:** existing pages and live MVP links; not yet audited against the full quality bar.
 
 No new project or PRD was started. The next milestone remains approval and publication of the existing CareNest revision, not another duplicate document.
+
+
+## Repository re-check — 7 December 2026
+
+**Decision:** CareNest remains blocked at approval/publication. No branch merge, deployment or publication was performed.
+
+### Fresh repository state
+- Compared `main` with `review/carenest-case-study-v1-1-2026-11-16`: review branch is still **4 commits ahead, 0 behind**.
+- `main` remains at `7803ba7f566ab82dca42b0bf9daf46436e800d22`; it still serves the older `carenest.html` blob (`7cf7eb8f4dcc7af205430ed81f64bd2f2daa8d8f`).
+- Review-branch files remain: `carenest.html` blob `315f5c2bdfdfd4c76eaac86dc0998334e73c853d`; `index.html` blob `c700907c9251732d14c27bd4b86118e0bfff8a6e`.
+- The existing progress record is present on the review branch; it is not present on `main`.
+- No CareNest pull request was found in the repository's PR search.
+- The live portfolio and live CareNest URL could not be fetched by the available inspection route, so live publication remains unverified.
+
+### Final QA re-check
+- Confirmed the revised case-study HTML includes the contribution section, corrected RICE table (Immunization Reminder 1.25; Expert Q&A 1.2), the explicit correction callout, research-location caveat, PRD/RICE scope mismatch, Reach-unit ambiguity, original PRD targets, proposed metric, limitations and separate later Hybrid Care Guide iteration.
+- Confirmed the homepage card is labeled **PM Programme Simulation · Discovery · Prototype** and the app link is labeled **View separate later iteration**. It no longer calls the original project an independent MVP for first-time mothers.
+- Confirmed page title, language declaration and viewport metadata. The HTML source has no original programme-prototype screenshots. The source does not contain a `prefers-reduced-motion` media query; this is a small accessibility/presentation improvement to consider before calling visual QA complete.
+- Static text checks pass for the key evidence boundaries. Live rendering, external link behavior, keyboard walkthrough and mobile visual QA remain unverified.
+
+### Approval-ready actions (unchanged)
+1. Review the current case-study and homepage changes on the branch.
+2. Recover 2–3 screenshots from the original programme prototype if they exist; do not substitute screenshots from the later Hybrid Care Guide.
+3. Consider adding a reduced-motion override and perform keyboard/mobile visual checks.
+4. Obtain explicit approval before merging or publishing.
+5. After approval, verify the live page, navigation and separate demo link before counting CareNest as polished.
+
+**Portfolio position:** Nestuge and Clinsights remain previously reported published but not re-audited. CareNest is still not counted as polished. Kindred/TTC remains blocked until CareNest is approved, published and live-verified. Gatherly and Rentwise remain unaudited. No new project or PRD was started.
