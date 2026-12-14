@@ -112,3 +112,32 @@ No new project or PRD was started. The next milestone remains approval and publi
 5. After approval, verify the live page, navigation and separate demo link before counting CareNest as polished.
 
 **Portfolio position:** Nestuge and Clinsights remain previously reported published but not re-audited. CareNest is still not counted as polished. Kindred/TTC remains blocked until CareNest is approved, published and live-verified. Gatherly and Rentwise remain unaudited. No new project or PRD was started.
+
+
+## Final presentation QA — 14 December 2026
+
+**Decision:** CareNest remains unmerged and unpublished. No merge, deployment or publication was performed.
+
+### Fresh repository check
+- Re-read this progress record and the current main and review-branch versions of carenest.html and index.html.
+- Compared main with review/carenest-case-study-v1-1-2026-11-16: review branch is **5 commits ahead, 0 behind**. Main remains at 7803ba7f566ab82dca42b0bf9daf46436e800d22.
+- Review branch has no pull request. The progress record remains branch-only; the main-branch fetch returns not found.
+- Review branch homepage still accurately labels CareNest as a PM Programme Simulation and the AppDeploy link as a separate later iteration.
+
+### Concrete improvement completed
+- Added a prefers-reduced-motion: reduce CSS override to the existing CareNest case-study page. It disables smooth scrolling and minimizes animation/transition duration for visitors who request reduced motion.
+- No new case-study copy, PRD or duplicate document was created.
+
+### Remaining verification gaps
+- No original programme-prototype screenshots were found in the reviewed page or progress record; the case page currently has no embedded images. Do not substitute later Hybrid Care Guide screens.
+- Keyboard walkthrough, mobile visual review, live Netlify rendering, internal navigation and separate demo-link behavior remain unverified.
+- The separate Hybrid Care Guide deployment must not be represented as clinically validated or as evidence of user outcomes. The stored five-scenario test plan has no complete pass/fail record; historical logs include a failed guide request and logo resource-load error.
+
+### Approval checklist
+1. Review the CareNest case page and corrected homepage card on the review branch.
+2. If original programme prototype screenshots are available, add only those traceable screens; otherwise approve the documented flow narrative without fabricated visuals.
+3. Perform keyboard and mobile visual checks before publication.
+4. Explicitly approve merge/publication; do not merge or deploy without that approval.
+5. After publication, verify the live page, in-page navigation and separately labeled demo link.
+
+**Portfolio position:** Nestuge and Clinsights remain previously reported published but unaudited against the full bar. CareNest remains not counted as polished until approved, published and live-verified. Kindred/TTC remains next only after CareNest passes. Gatherly and Rentwise remain existing work awaiting audit. No new project or PRD was started.
