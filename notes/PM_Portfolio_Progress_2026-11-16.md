@@ -141,3 +141,26 @@ No new project or PRD was started. The next milestone remains approval and publi
 5. After publication, verify the live page, in-page navigation and separately labeled demo link.
 
 **Portfolio position:** Nestuge and Clinsights remain previously reported published but unaudited against the full bar. CareNest remains not counted as polished until approved, published and live-verified. Kindred/TTC remains next only after CareNest passes. Gatherly and Rentwise remain existing work awaiting audit. No new project or PRD was started.
+
+
+
+## Repository checkpoint — 21 December 2026
+
+**Decision:** CareNest remains on the review branch and is not merged, deployed, or published. No user approval was present in the current task, so no merge/publication action was taken.
+
+### Fresh repository review
+- Compared `main` with `review/carenest-case-study-v1-1-2026-11-16`: review branch is **7 commits ahead, 0 behind**.
+- `main` remains at `7803ba7f566ab82dca42b0bf9daf46436e800d22`; it continues to contain the older CareNest HTML and older homepage project-card wording.
+- Review-branch changes remain limited to `carenest.html`, `index.html`, and this progress record.
+- Repository PR search returned no pull requests for this repository.
+- The review-branch CareNest source includes a `prefers-reduced-motion: reduce` override, previously committed as `d6df654`.
+- Live rendering and the public Netlify page remain unverified through the available inspection path.
+
+### Remaining approval/release gates
+1. User review/approval of the branch revision.
+2. Original programme-prototype screenshots, if recoverable; do not use later Hybrid Care Guide screenshots as substitutes.
+3. Keyboard and mobile visual walkthrough.
+4. Explicit authorization before merge/publication.
+5. Post-publication verification of the rendered case page, in-page navigation and separately labeled demo link.
+
+No new project, PRD, or duplicate CareNest copy was created in this checkpoint. Nestuge and Clinsights remain previously reported published but unaudited; CareNest remains uncounted as polished; Kindred/TTC remains gated behind CareNest approval and live verification; Gatherly and Rentwise remain unaudited.
